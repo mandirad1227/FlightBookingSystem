@@ -1,1 +1,15 @@
-<Solution />
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Solution Items/src/">
+    <Project Path="../../../../../../../../Projects/Backend/FlightBookingSystem/FlightBooking.API/FlightBooking.API.csproj" />
+    <Project Path="../../../../../../../../Projects/Backend/FlightBookingSystem/FlightBooking.Application/FlightBooking.Application.csproj" />
+    <Project Path="../../../../../../../../Projects/Backend/FlightBookingSystem/FlightBooking.Domain/FlightBooking.Domain.csproj" />
+    <Project Path="../../../../../../../../Projects/Backend/FlightBookingSystem/FlightBooking.Infrastructure/FlightBooking.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/tests/">
+    <Project Path="../../../../../../../../Projects/Backend/FlightBookingSystem/FlightBooking.Tests/FlightBooking.Tests.csproj" />
+  </Folder>
+</Solution>

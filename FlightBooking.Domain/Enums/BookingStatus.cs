@@ -2,9 +2,11 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace FlightBooking.Domain.Enums
-{
-    internal class BookingStatus
-    {
-    }
+namespace FlightBooking.Domain.Enums;
+
+public enum BookingStatus 
+{ 
+    Pending, 
+    Confirmed,
+    Cancelled
 }

@@ -15,6 +15,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\FlightBooking.Application\FlightBooking.Application.csproj" />
+    <ProjectReference Include="..\FlightBooking.Domain\FlightBooking.Domain.csproj" />
+    <ProjectReference Include="..\FlightBooking.Infrastructure\FlightBooking.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 
